@@ -12,12 +12,20 @@ Personal portfolio website for Enock Omondi, showcasing creative design, digital
 - WhatsApp automation and client operations concepts
 - AI agents, RAG/MCP systems, and automation strategy
 
+## Repository layout
+
+The deployable static site is kept at the repository root for GitHub Pages:
+
+- `index.html` - website entry point
+- `assets/` - local portfolio images
+- `.github/workflows/pages.yml` - automatic GitHub Pages deployment
+
 ## Local Preview
 
-The site is a static website in `dist/`. Run:
+The site is a static website in the repository root. Run:
 
 ```bash
-python3 -m http.server 8123 --directory dist
+python3 -m http.server 8123
 ```
 
 Then open `http://127.0.0.1:8123`.
