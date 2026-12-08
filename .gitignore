@@ -1,5 +1,8 @@
 qa/
 archive/
+dist/
+website/
+.openai/
 .DS_Store
 .sites-runtime/
 .env
